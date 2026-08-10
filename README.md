@@ -103,4 +103,4 @@ WiFi 名称、密码、NTP 服务器与时区在 `Core/Src/esp8266.c` 中配置�
 
 ## 许可证 / License
 
-[MIT](LICENSE) © 2026 <你的名字 / Your Name>
+[MIT](LICENSE) © 2026 qq279639112
