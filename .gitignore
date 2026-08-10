@@ -1,0 +1,43 @@
+# Keil MDK
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/JLinkSettings.ini
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+MDK-ARM/*.scvd
+MDK-ARM/EventRecorderStub.scvd
+MDK-ARM/startup_stm32g030xx.lst
+MDK-ARM/Listings/
+MDK-ARM/Objects/
+*.uvguix
+
+# Build output
+Build/
+build/
+Debug/
+*.o
+*.d
+*.lst
+*.map
+*.hex
+*.bin
+*.axf
+*.crf
+*.dep
+*.sct
+*.bak
+
+# STM32CubeMX
+.mxproject
+
+# Altium Designer
+*.PrjPcbStructure
+*.Log
+History/
+__Previews/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
